@@ -148,10 +148,10 @@ Elke HTML document heeft standaard `<meta name="viewport" content="width=device-
  - [Web Vitals](https://web.dev/articles/vitals)
  - [My Challenge to the Web Performance Community — Philip Walton van Google](https://philipwalton.com/articles/my-challenge-to-the-web-performance-community/)
 
-### PageSpeed Insights
+## PageSpeed Insights
 
 
-### WebPageTest
+## WebPageTest
 
 
 

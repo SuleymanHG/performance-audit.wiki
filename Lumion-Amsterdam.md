@@ -255,8 +255,13 @@ Elke HTML document heeft standaard `<meta name="viewport" content="width=device-
 
 ## WebPageTest
 
+### Waterfall chart
+![Schermafbeelding 2025-04-16 013101](https://github.com/user-attachments/assets/0af26b43-1525-44e6-bad3-63ceb3dc0f1f)
 
 
 
+#### Bronnen WebPageTest
 
+- [WebPageTest](https://www.webpagetest.org/)
+- [How to read a WebPageTest Waterfall View chart](https://nooshu.com/blog/2019/10/02/how-to-read-a-wpt-waterfall-chart/)
 

@@ -15,6 +15,7 @@ Voor deze opdracht doe ik een performance-audit op de website van mijn oude midd
 
 ### Lighthouse Performance test
 
+#### Mobile test
 ![Schermafbeelding 2025-04-15 223559](https://github.com/user-attachments/assets/ce064b14-a4f7-43cc-aaa5-0a4027858b77)
 
 

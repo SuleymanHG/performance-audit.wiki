@@ -18,6 +18,15 @@ Voor deze opdracht doe ik een performance-audit op de website van mijn oude midd
 ![Schermafbeelding 2025-04-15 223559](https://github.com/user-attachments/assets/ce064b14-a4f7-43cc-aaa5-0a4027858b77)
 
 
+
+
+
+#### Bronnen Lighthouse Performance test
+
+ - [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/)
+ - [Web Vitals](https://web.dev/articles/vitals)
+ - [My Challenge to the Web Performance Community — Philip Walton van Google](https://philipwalton.com/articles/my-challenge-to-the-web-performance-community/)
+
 ### PageSpeed Insights
 
 

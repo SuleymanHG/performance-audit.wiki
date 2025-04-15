@@ -9,3 +9,11 @@ Ik heb de opdracht gekregen om een Performance Audit uit te voeren op website in
 4. Als laatste pas je de Readme van dit project aan, zodat je daar een korte samenvatting hebt staan
 
 ***
+
+# Deze opdracht is done als:
+
+- [ ] Je hebt voor Mobile een Lighthouse Performance test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak
+- [ ] Je hebt voor Desktop een Lighthouse Performance test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak
+- [ ] Je hebt een PageSpeed Insights test gedaan op een bestaande website en de verschillen en Real User Metrics van de Chrome User Experience Report data zijn gedocumenteerd in de Wiki van deze deeltaak
+- [ ] Je hebt een WebPageTest Site Performance test gedaan op een bestaande website en de waterfall chart is gedocumenteerd in de Wiki van deze deeltaak
+- [ ] Je hebt een korte samenvatting in je Readme toegevoegd

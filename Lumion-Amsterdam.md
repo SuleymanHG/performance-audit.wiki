@@ -57,21 +57,91 @@ Verwijderen van dubbele Javascript code.
 
 **Preload Largest Contentful Paint image**
 
+Dit houd in dat je [LCP (large contentful paint)](https://web.dev/articles/optimize-lcp?utm_source=lighthouse&utm_medium=devtools#optimize_when_the_resource_is_discovered) laadtijd lager is dan 2.5s voor minimaal 75% van de pagina bezoeken. 
 
 
 ***
-User Timing marks and measures
-All text remains visible during webfont loads
-Lazy load third-party resources with facades
-Largest Contentful Paint image was not lazily loaded
-Avoid large layout shifts
-Uses passive listeners to improve scrolling performance
-Avoids document.write()
-Avoid non-composited animations
-Has a <meta name="viewport"> tag with width or initial-scale
 
+**User Timing marks and measures**
 
+Dit is een api die je in je code kan toevoegen, hiermee kan je timinggegevens halen uit je code om te zien waar veel tijd aan wordt besteed.
 
+***
+
+**All text remains visible during webfont loads**
+
+Dit houdt in dat je best practices gebruikt voor het gebruik van webfont. Webfont kunnen de bijvoorbeeld de LCP beïnvloeden, omdat het grote bestanden kunnen zijn die ingeladen moeten worden.
+
+***
+
+**Lazy load third-party resources with facades**
+
+Dit gaat over 3e partij resources die je toevoegd aan je website, stel je voegt een Youtube video toe aan je site. inplaats van het meteen laden van de video kan je een ervoor zorgen dat het de content pas laad als iemand het wil afspelen.
+
+***
+
+**Largest Contentful Paint image was not lazily loaded**
+
+Normaal gezien is goed als je images etc lazy load, maar bijvoorbeeld in het geval van een hero-section is het beter als je dat niet gebruikt sinds het de eerste een grootste vlak van content is die een gebruiker ziet in de homepage.
+
+***
+
+**Avoid large layout shifts**
+
+Betekent dat je grote verplaatsingen van elementen vermijd tijdens het scrollen of na het klikken van een knop.
+
+***
+
+**Uses passive listeners to improve scrolling performance**
+
+Je kan passive toevoegen in je eventlisteners die zorgen ervoor dat de browser niet wacht, normaal gezien wacht de browser om te zien of de eventlisteners het scrollen verhinderd dit vermijd dat.
+
+***
+
+**Avoids document.write()**
+
+Je gebruik geen `document.write()` dit wordt bijvoorbeeld gebruikt om scripts van derden in te laden in je Javascript. Dit moet je vermijden sinds het voor langere laadtijden zorgt.
+
+***
+
+**Avoid non-composited animations**
+
+Dit houd in dat je gecomponeerde animaties gebruikt in je code, in het voorbeeld hieronder is het duidelijker te zien.
+
+**Non-composited animation:**
+```
+/* Niet ideaal */
+.element {
+  animation: move 1s ease;
+}
+
+@keyframes move {
+  from { top: 0; }
+  to { top: 100px; }
+} 
+```
+
+**Composited animation:**
+```
+/* Veel beter */
+.element {
+  animation: move 1s ease;
+  will-change: transform;
+}
+
+@keyframes move {
+  from { transform: translateY(0); }
+  to { transform: translateY(100px); }
+}
+```
+
+***
+
+**Has a <meta name="viewport"> tag with width or initial-scale**
+
+Elke HTML document heeft standaard `<meta name="viewport" content="width=device-width, initial-scale=1">` staan in de head, dit zorgt ervoor dat je [300ms minder tik vertraging](https://developer.chrome.com/blog/300ms-tap-delay-gone-away?utm_source=lighthouse&utm_medium=devtools&hl=nl) hebt.
+
+***
 
 #### Bronnen Lighthouse Performance test
  - [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/)

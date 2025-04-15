@@ -10,6 +10,8 @@ Ik heb de opdracht gekregen om een Performance Audit uit te voeren op website in
 
 ***
 ## Lumion Amsterdam
+Lumion Amsterdam is mijn oude middelbare school
+Voor deze opdracht doe ik een performance-audit op de website van mijn oude middelbare school. Voor ouders is het belangrijk dat ze snel informatie kunnen vinden over inschrijvingen, ouderavonden of contact met de school. Leerlingen gebruiken de site bijvoorbeeld voor praktische info over lesmateriaal of activiteiten. Als de website traag is of slecht werkt op mobiel, zorgt dat voor frustratie en afhakers. Een snelle en gebruiksvriendelijke site helpt om deze groepen beter te bereiken en maakt de communicatie een stuk effectiever.
 
 ### Lighthouse Performance test
 

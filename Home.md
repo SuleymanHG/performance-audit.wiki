@@ -10,7 +10,8 @@ Ik heb de opdracht gekregen om een Performance Audit uit te voeren op website in
 
 ***
 
-# Deze opdracht is done als:
+# Definition of done
+Deze opdracht is done als:
 
 - [ ] Je hebt voor Mobile een Lighthouse Performance test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak
 - [ ] Je hebt voor Desktop een Lighthouse Performance test gedaan op een bestaande website en de test is gedocumenteerd in de Wiki van deze deeltaak

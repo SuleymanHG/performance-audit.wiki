@@ -37,7 +37,7 @@ Voor deze opdracht doe ik een performance-audit op de website van mijn oude midd
 Dit houd in dat je gecomponeerde animaties gebruikt in je code, in het voorbeeld hieronder is het duidelijker te zien.
 
 **Non-composited animation:**
-```
+```css
 /* Niet ideaal */
 .element {
   animation: move 1s ease;
@@ -50,7 +50,7 @@ Dit houd in dat je gecomponeerde animaties gebruikt in je code, in het voorbeeld
 ```
 
 **Composited animation:**
-```
+```css
 /* Veel beter */
 .element {
   animation: move 1s ease;
